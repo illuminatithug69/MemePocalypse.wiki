@@ -11,9 +11,9 @@ Welcome to the Memepocalypse Wiki Page! You probably came here from our server, 
 ###Spawning In
 
 You just spawned into the server and need some guidance? Well all you need to do to play is:
-1. Go to the helicopter
-2. Right click Moon Man to select a kit
-3. Right click the sign IN the HELICOPTER
+-1. Go to the helicopter
+-2. Right click Moon Man to select a kit
+-3. Right click the sign IN the HELICOPTER
 
 ###Surviving
 
