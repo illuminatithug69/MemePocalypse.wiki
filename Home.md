@@ -71,73 +71,73 @@ P90
 ## A Detailed List Of The Guns
 Here is a list of all of the guns:
 
-BB Gun:
+-BB Gun:
    - Ammo: BBGun Pellets
    - Damage: 2
    - Ammo Capacity: 10
    - Headshot Bonus Damage: 1
-M1911:
+-M1911:
    - Ammo: M1911 Ammo
    - Damage: 5
    - Ammo Capacity: 8
    - Headshot Bonus Damage: 3
-Desert Eagle:
+-Desert Eagle:
    - Ammo: Desert Eagle Ammo
    - Damage: 10
    - Ammo Capacity: 8
    - Headshot Bonus Damage: 9
-Python:
+-Python:
    - Ammo: Python Ammo
    - Damage: 14
    - Ammo Capacity: 6
    - Headshot Bonus Damage: 12
-M1 Garande:
+-M1 Garande:
    - Ammo: M1 Garand Ammo
    - Damage: 8
    - Ammo Capacity: 6
    - Headshot Bonus Damage: 17
-FAMAS:
+-FAMAS:
    - Ammo: FAMAS Ammo
    - Damage: 8.5
    - Ammo Capacity: 40
    - Headshot Bonus Damage: 15
    - Burst Fire: True
-P90:
+-P90:
    - Ammo: P90 Ammo
    - Damage: 5.5
    - Ammo Capacity: 50
    - Headshot Bonus Damage: 5
-Barrett:
+-Barrett:
    - Ammo: Barrett Ammo
    - Damage: 28
    - Ammo Capacity: 5
    - Headshot Bonus Damage: 100
-HKMG4:
+-HKMG4:
    - Ammo: HK MG4 Ammo
    - Damage: 10
    - Ammo Capacity: 200
    - Headshot Bonus Damage: 5
-M32 Grenade Launcher:
+-M32 Grenade Launcher:
    - Ammo: M32 Ammo
    - Damage: EXPLOSION
    - Ammo Capacity: 1
    - Headshot Bonus Damage: EXPLOSION
-Sawed-Off:
+-Sawed-Off:
    - Ammo: Shotgun Shells
    - Damage: 15 x 5
    - Ammo Capacity: 200
    - Headshot Bonus Damage: 0
-KSG Shotgun
+-KSG Shotgun
    - Ammo: KSG Shells
    - Damage: 35
    - Ammo Capacity: 14
    - Headshot Bonus Damage: 10
-Wasp Injection Knife:
+-Wasp Injection Knife:
    - Ammo: CO2 Canisters
    - Damage: ???
    - Ammo Capacity: 1
    - Headshot Bonus Damage: 0
-Chainsaw:
+-Chainsaw:
    - Ammo: Fuel(Charcoal)
    - Damage: 10
    - Ammo Capacity: 100
