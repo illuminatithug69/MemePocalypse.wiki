@@ -71,78 +71,92 @@ P90
 ## A Detailed List Of The Guns
 Here is a list of all of the guns:
 
--BB Gun:
+BB Gun:
    - Ammo: BBGun Pellets
    - Damage: 2
    - Ammo Capacity: 10
    - Headshot Bonus Damage: 1
--M1911:
+
+M1911:
    - Ammo: M1911 Ammo
    - Damage: 5
    - Ammo Capacity: 8
    - Headshot Bonus Damage: 3
--Desert Eagle:
+
+Desert Eagle:
    - Ammo: Desert Eagle Ammo
    - Damage: 10
    - Ammo Capacity: 8
    - Headshot Bonus Damage: 9
--Python:
+
+Python:
    - Ammo: Python Ammo
    - Damage: 14
    - Ammo Capacity: 6
    - Headshot Bonus Damage: 12
--M1 Garande:
+
+M1 Garande:
    - Ammo: M1 Garand Ammo
    - Damage: 8
    - Ammo Capacity: 6
    - Headshot Bonus Damage: 17
--FAMAS:
+
+FAMAS:
    - Ammo: FAMAS Ammo
    - Damage: 8.5
    - Ammo Capacity: 40
    - Headshot Bonus Damage: 15
    - Burst Fire: True
--P90:
+
+P90:
    - Ammo: P90 Ammo
    - Damage: 5.5
    - Ammo Capacity: 50
    - Headshot Bonus Damage: 5
--Barrett:
+
+Barrett:
    - Ammo: Barrett Ammo
    - Damage: 28
    - Ammo Capacity: 5
    - Headshot Bonus Damage: 100
--HKMG4:
+
+HKMG4:
    - Ammo: HK MG4 Ammo
    - Damage: 10
    - Ammo Capacity: 200
    - Headshot Bonus Damage: 5
--M32 Grenade Launcher:
+
+M32 Grenade Launcher:
    - Ammo: M32 Ammo
    - Damage: EXPLOSION
    - Ammo Capacity: 1
    - Headshot Bonus Damage: EXPLOSION
--Sawed-Off:
+
+Sawed-Off:
    - Ammo: Shotgun Shells
    - Damage: 15 x 5
    - Ammo Capacity: 200
    - Headshot Bonus Damage: 0
--KSG Shotgun
+
+KSG Shotgun
    - Ammo: KSG Shells
    - Damage: 35
    - Ammo Capacity: 14
    - Headshot Bonus Damage: 10
--Wasp Injection Knife:
+
+Wasp Injection Knife:
    - Ammo: CO2 Canisters
    - Damage: ???
    - Ammo Capacity: 1
    - Headshot Bonus Damage: 0
--Chainsaw:
+
+Chainsaw:
    - Ammo: Fuel(Charcoal)
    - Damage: 10
    - Ammo Capacity: 100
    - Headshot Bonus Damage: 0
    - CHAINSAW!?!?!?!: True
+
 ## A Detailed List Of The Loot
 A list of the lootsss:
 ### Civilian Chests
@@ -150,11 +164,13 @@ Civ_Common:
  - Leather Armor
  - Food
  - Basic Weapons
+
 Civ_Uncommon:
  - Leather Armor
  - Motorcycle Helmet
  - Food
  - Basic Weapons
+
 Civ_Rare:
  - Leather Armor
  - Dirt Bike Boots
@@ -162,6 +178,7 @@ Civ_Rare:
  - Food
  - Better Weapons
  - Sawed-Off & M1 Grande
+
 Civ_Legendary:
  - Leather Armor
  - Chain Armor & Iron Armor
@@ -178,32 +195,41 @@ Civ_Legendary:
  - Better Weapons
  - Sawed-Off & M1 Grande
  - M1911
+
 ### Shop Chests
+
 Shop_Common:
  - Leather Armor
+
 Shop_Uncommon:
  - Leather Armor
  - Better Weapons
  - Food
+
 Shop_Rare:
  - Leather Armor & Leather Armor(Prot 1)
  - BB Gun & Pellets
  - Saddle & Horse Armor
  - Food
+
 ### Workplace Chests
+
 Workplace_Common:
  - Chain Armor
  - Food
+
 Workplace_Uncommon:
  - Chain Armor(Prot 1)
  - Iron Armor
  - Fuel(Coal)
+
 Workplace_Common:
  - Chain Armor(Prot 1)
  - Iron Armor(Prot 1)
  - Instant Damage Pot
  - Diamond Chestplate
  - Food
+
 Workplace_Legendary:
  - Chainsaw
  - Fuel(Charcoal)
@@ -215,12 +241,15 @@ Workplace_Legendary:
  - Instant Damage Pot
  - Instant Heal Pot
  - Food
+
 ### Military Chests
+
 Mil_Common:
  - M1911
  - Desert Eagle
  - MRE
  - Leather Armor(Prot 1)
+
 Mil_Uncommon:
  - M1911
  - Desert Eagle
@@ -229,6 +258,7 @@ Mil_Uncommon:
  - Gunpowder
  - Military Helmet
  - Leather Armor(Prot 1)
+
 Mil_Rare:
  - M1911
  - Desert Eagle
@@ -245,6 +275,7 @@ Mil_Rare:
  - Leather Armor(Prot 1)
  - Tomahawk
  - Army Knife
+
 Mil_Legendary:
  - M1911
  - Desert Eagle
@@ -267,6 +298,7 @@ Mil_Legendary:
  - Army Knife
  - CO2 Canister
  - Wasp Injection Knife
+
 ### MemeMaster
  Find out for yourself!(Lots of cool items)
 
