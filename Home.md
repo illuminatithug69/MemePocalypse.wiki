@@ -72,77 +72,77 @@ P90
 Here is a list of all of the guns:
 
 BB Gun:
-    Ammo: BBGun Pellets
-    Damage: 2
-    Ammo Capacity: 10
-    Headshot Bonus Damage: 1
+   - Ammo: BBGun Pellets
+   - Damage: 2
+   - Ammo Capacity: 10
+   - Headshot Bonus Damage: 1
 M1911:
-    Ammo: M1911 Ammo
-    Damage: 5
-    Ammo Capacity: 8
-    Headshot Bonus Damage: 3
+   - Ammo: M1911 Ammo
+   - Damage: 5
+   - Ammo Capacity: 8
+   - Headshot Bonus Damage: 3
 Desert Eagle:
-    Ammo: Desert Eagle Ammo
-    Damage: 10
-    Ammo Capacity: 8
-    Headshot Bonus Damage: 9
+   - Ammo: Desert Eagle Ammo
+   - Damage: 10
+   - Ammo Capacity: 8
+   - Headshot Bonus Damage: 9
 Python:
-    Ammo: Python Ammo
-    Damage: 14
-    Ammo Capacity: 6
-    Headshot Bonus Damage: 12
+   - Ammo: Python Ammo
+   - Damage: 14
+   - Ammo Capacity: 6
+   - Headshot Bonus Damage: 12
 M1 Garande:
-    Ammo: M1 Garand Ammo
-    Damage: 8
-    Ammo Capacity: 6
-    Headshot Bonus Damage: 17
+   - Ammo: M1 Garand Ammo
+   - Damage: 8
+   - Ammo Capacity: 6
+   - Headshot Bonus Damage: 17
 FAMAS:
-    Ammo: FAMAS Ammo
-    Damage: 8.5
-    Ammo Capacity: 40
-    Headshot Bonus Damage: 15
-    Burst Fire: True
+   - Ammo: FAMAS Ammo
+   - Damage: 8.5
+   - Ammo Capacity: 40
+   - Headshot Bonus Damage: 15
+   - Burst Fire: True
 P90:
-    Ammo: P90 Ammo
-    Damage: 5.5
-    Ammo Capacity: 50
-    Headshot Bonus Damage: 5
+   - Ammo: P90 Ammo
+   - Damage: 5.5
+   - Ammo Capacity: 50
+   - Headshot Bonus Damage: 5
 Barrett:
-    Ammo: Barrett Ammo
-    Damage: 28
-    Ammo Capacity: 5
-    Headshot Bonus Damage: 100
+   - Ammo: Barrett Ammo
+   - Damage: 28
+   - Ammo Capacity: 5
+   - Headshot Bonus Damage: 100
 HKMG4:
-    Ammo: HK MG4 Ammo
-    Damage: 10
-    Ammo Capacity: 200
-    Headshot Bonus Damage: 5
+   - Ammo: HK MG4 Ammo
+   - Damage: 10
+   - Ammo Capacity: 200
+   - Headshot Bonus Damage: 5
 M32 Grenade Launcher:
-    Ammo: M32 Ammo
-    Damage: EXPLOSION
-    Ammo Capacity: 1
-    Headshot Bonus Damage: EXPLOSION
+   - Ammo: M32 Ammo
+   - Damage: EXPLOSION
+   - Ammo Capacity: 1
+   - Headshot Bonus Damage: EXPLOSION
 Sawed-Off:
-    Ammo: Shotgun Shells
-    Damage: 15 x 5
-    Ammo Capacity: 200
-    Headshot Bonus Damage: 0
+   - Ammo: Shotgun Shells
+   - Damage: 15 x 5
+   - Ammo Capacity: 200
+   - Headshot Bonus Damage: 0
 KSG Shotgun
-    Ammo: KSG Shells
-    Damage: 35
-    Ammo Capacity: 14
-    Headshot Bonus Damage: 10
+   - Ammo: KSG Shells
+   - Damage: 35
+   - Ammo Capacity: 14
+   - Headshot Bonus Damage: 10
 Wasp Injection Knife:
-    Ammo: CO2 Canisters
-    Damage: ???
-    Ammo Capacity: 1
-    Headshot Bonus Damage: 0
+   - Ammo: CO2 Canisters
+   - Damage: ???
+   - Ammo Capacity: 1
+   - Headshot Bonus Damage: 0
 Chainsaw:
-    Ammo: Fuel(Charcoal)
-    Damage: 10
-    Ammo Capacity: 100
-    Headshot Bonus Damage: 0
-    CHAINSAW!?!?!?!: True
+   - Ammo: Fuel(Charcoal)
+   - Damage: 10
+   - Ammo Capacity: 100
+   - Headshot Bonus Damage: 0
+   - CHAINSAW!?!?!?!: True
 ## A Detailed List Of The Loot
 A list of the lootsss:
 ### Civilian Chests
