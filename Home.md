@@ -312,21 +312,28 @@ We also have lots of other random chests but you need to find them for yourselve
 ## A Detailed List Of Zombies
 
 ### Normal Zombie(Pepe)
+
 ![](http://i.imgur.com/hcM2L0X.png)
  - Damage: 5
  - Speed: Normal
  - Abilities: None    
+
 ### Smoker Zombie(Pepe)
+
 ![](http://i.imgur.com/3mI80Ip.jpg)
  - Damage: 5
  - Speed: Slower
  - Abilities: AoE Blindness and damage
+
 ### Suicide Zombie(Pepe)
+
 ![](http://i.imgur.com/2AuOHOI.png)
  - Damage: Alot
  - Speed: Slowest
  - Abilities: Pulls you towards it and explodes on impact. Also explodes on death(LOTS of damage)
+
 ### Sanic Zombie(Pepe)
+
 ![](http://i.imgur.com/lsiBJxW.png)
  - Damage: 4
  - Speed: Sanic Speed
