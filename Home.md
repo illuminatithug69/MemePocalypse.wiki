@@ -28,6 +28,8 @@ Speaking of players we have a **ranged chat system** which means that only playe
 
 If you played a couple rounds you probably have some zombie kills stacked up. Press tab(or whatever you use for player list.) to see your zombie kills. If you look in Moon Man you see that there are various kits. Those kits are unlocked with zombie kills like 50, 200 ect. You will want to use those higher up kits because they allow you to spawn in with guns and other good items. There are also dungeons around the map that contain valuable MEME MASTER items that are very OP and are some of the best items in the game.
 
+Another thing that you should look out for are crates. You can find crates or buy crates from the shop and they require a key. The crates give you a random items from a selection of items depending on the crate. The crates can have the best items in the game.
+
 ## Crafting Recipes
  You can use scarp metals from chests around the map to craft your own guns/ammo. Here are all of the crafting recipes:
 
@@ -95,7 +97,7 @@ Python:
    - Ammo Capacity: 6
    - Headshot Bonus Damage: 12
 
-M1 Garande:
+M1 Garand:
    - Ammo: M1 Garand Ammo
    - Damage: 8
    - Ammo Capacity: 6
@@ -264,7 +266,7 @@ Mil_Rare:
  - Desert Eagle
  - Python
  - Sawed-Off
- - M1 Grande
+ - M1 Garand
  - P90
  - FAMAS
  - Scrap Metal
@@ -281,7 +283,7 @@ Mil_Legendary:
  - Desert Eagle
  - Python
  - Sawed-Off
- - M1 Grande
+ - M1 Garand
  - P90
  - FAMAS
  - Barrett
@@ -304,6 +306,8 @@ Mil_Legendary:
 
 ### Extras
 We also have lots of other random chests but you need to find them for yourselves and discover whats in them
+
+##
     
 
 
