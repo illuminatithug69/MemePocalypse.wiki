@@ -30,6 +30,8 @@ If you played a couple rounds you probably have some zombie kills stacked up. Pr
 
 Another thing that you should look out for are crates. You can find crates or buy crates from the shop and they require a key. The crates give you a random items from a selection of items depending on the crate. The crates can have the best items in the game.
 
+You can also find scrap pieces of wood or metal. Those are very valuable and can be used to create ammo and guns. Keep them in your inventory even if you think you shouldn't because they can be very useful later on and can be used in crafting the _wonder weapon_. 
+
 ## Crafting Recipes
  You can use scarp metals from chests around the map to craft your own guns/ammo. Here are all of the crafting recipes:
 
@@ -307,8 +309,28 @@ Mil_Legendary:
 ### Extras
 We also have lots of other random chests but you need to find them for yourselves and discover whats in them
 
-##
-    
+## A Detailed List Of Zombies
+
+### Normal Zombie(Pepe)
+![](http://i.imgur.com/hcM2L0X.png)
+ - Damage: 5
+ - Speed: Normal
+ - Abilities: None    
+### Smoker Zombie(Pepe)
+![](http://i.imgur.com/3mI80Ip.jpg)
+ - Damage: 5
+ - Speed: Slower
+ - Abilities: AoE Blindness and damage
+### Suicide Zombie(Pepe)
+![](http://i.imgur.com/2AuOHOI.png)
+ - Damage: Alot
+ - Speed: Slowest
+ - Abilities: Pulls you towards it and explodes on impact. Also explodes on death(LOTS of damage)
+### Sanic Zombie(Pepe)
+![](http://i.imgur.com/lsiBJxW.png)
+ - Damage: 4
+ - Speed: Sanic Speed
+ - Abilities: Super fast and hard to hit. Likes to spin in circles.
 
 
 
