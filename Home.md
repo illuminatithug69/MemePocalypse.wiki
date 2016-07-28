@@ -72,6 +72,8 @@ Desert Eagle
 ![](http://i.imgur.com/A8WcikA.png)
 P90
 ![](http://i.imgur.com/bTIzjps.png)
+DubstepGun
+![](http://i.imgur.com/uF9f3gU.png)
 ## A Detailed List Of The Guns
 Here is a list of all of the guns:
 
