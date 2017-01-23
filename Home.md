@@ -11,9 +11,9 @@ Welcome to the Memepocalypse Wiki Page! You probably came here from our server, 
 ###Spawning In
 
 You just spawned into the server and need some guidance? Well all you need to do to play is:
-- 1. Go to the helicopter
-- 2. Right click Moon Man to select a kit
-- 3. Right click the sign IN the HELICOPTER
+- 1. Type /mp
+- 2. Click on the sword
+- 3. Boom Boom Boom You are in!
 
 ###Surviving
 
@@ -22,11 +22,10 @@ Now that you have spawned in you need some help with surviving. You need to know
 You can find **Guns** around the map and they are the most powerful weapons, but you also need ammo. They can be very rare to find, but some are easier to find. Guns shoot with a Right Click  
 
 You should probably loot towns and military bases because they have good loot, unlike the random cabins or camps in the woods... but other players will have the same idea, and pvp is enabled so you will want to watch out for other players.
-Speaking of players we have a **ranged chat system** which means that only players near you will be able to see your in game text.
 
 ### Thriving
 
-If you played a couple rounds you probably have some zombie kills stacked up. Press tab(or whatever you use for player list.) to see your zombie kills. If you look in Moon Man you see that there are various kits. Those kits are unlocked with zombie kills like 50, 200 ect. You will want to use those higher up kits because they allow you to spawn in with guns and other good items. There are also dungeons around the map that contain valuable MEME MASTER items that are very OP and are some of the best items in the game.
+Other than looting towns and buildings you can risk your life and try to take on one of the various DUNGEONS around the map. They contain the valuable MEME MASTER chests and military chests. These chests can give you op weapons which will allow you to kill everyone around you. Dank
 
 Another thing that you should look out for are crates. You can find crates or buy crates from the shop and they require a key. The crates give you a random items from a selection of items depending on the crate. The crates can have the best items in the game.
 
