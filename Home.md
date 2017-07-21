@@ -41,25 +41,6 @@ Dense Metal
 ![](http://i.imgur.com/OXW0bci.png)
 Compressed Metal
 ![](http://i.imgur.com/aL6o3wm.png)
-### AMMO
-M1911 Ammo
-![](http://i.imgur.com/XNcalCC.png)
-Desert Eagle Ammo
-![](http://i.imgur.com/ohMT8ZV.png)
-Python Ammo
-![](http://i.imgur.com/gqlCyPZ.png)
-FAMAS Ammo
-![](http://i.imgur.com/dtPrOHg.png)
-P90 Ammo
-![](http://i.imgur.com/9125wt6.png)
-M1 Grande Ammo
-![](http://i.imgur.com/p7D3Uio.png)
-Barret Ammo
-![](http://i.imgur.com/zTaiKu9.png)
-Shotgun Shells
-![](http://i.imgur.com/TA7u1mD.png)
-KSG Shells
-![](http://i.imgur.com/voGxep5.png)
 ### GUNS
 M1 Grande
 ![](http://i.imgur.com/O0cNFSk.png)
